@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     images: ['/og-image.svg'],
   },
   verification: {
-    google: 'google-site-verification-code',
+    google: 'lobRsF-SQr85pHGuTKxUaDj50zSUCeyeVZiLlsH9deM',
   },
   icons: {
     icon: '/images/image.png',
